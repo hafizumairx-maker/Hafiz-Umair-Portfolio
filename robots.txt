@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# When you self-host this site on your own domain, replace the address below
+# with your own domain's sitemap address.
+Sitemap: https://muse.ai/s/hafiz-umair-portfolio-xii6xzxqxvxmxhmxqu/LwY4L0bPhsF9VnhE0y1IBakDY5RHWbRlWZHFhj1fzLs/sitemap.xml
